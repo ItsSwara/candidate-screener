@@ -1,0 +1,23 @@
+# Python
+backend/venv/
+backend/__pycache__/
+backend/**/__pycache__/
+*.pyc
+
+# Generated data (SQLite DB, embeddings) - regenerate via ingest.py + app runtime
+backend/data/
+
+# Knowledge base source PDFs are large and copyrighted - not committed.
+# Place them locally per README before running ingest.py.
+backend/kb/**/*.pdf
+
+# Env files (local Ollama config, no secrets by default, but keep out anyway)
+backend/.env
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# OS
+.DS_Store
+Thumbs.db
